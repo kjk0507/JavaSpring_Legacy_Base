@@ -1,1 +1,1 @@
-location.href = "/test";
+location.href = "/test2";
